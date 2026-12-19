@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-duckdb-doctor
+      name: "dsh-duckdb-doctor"
